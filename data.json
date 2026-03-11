@@ -1,0 +1,218 @@
+{
+  "company": {
+    "name": "TRANEX",
+    "description": "We specialize in manufacturing and developing professional Flywheel training equipment for gyms and training facilities.",
+    "about": {
+      "title": "About TRANEX",
+      "subtitle": "Leading the future of flywheel training technology",
+      "paragraphs": [
+        "TRANEX is a pioneer in manufacturing and developing professional flywheel training equipment for gyms and elite training facilities. We specialize in creating innovative, high-quality training systems that deliver exceptional performance and results.",
+        "Our mission is to revolutionize strength and conditioning training by providing cutting-edge flywheel technology that enables athletes and fitness enthusiasts to achieve their maximum potential. Every piece of equipment we manufacture combines precision engineering with user-focused design."
+      ],
+      "stats": [
+        {
+          "number": "3",
+          "label": "Product Lines"
+        },
+        {
+          "number": "100%",
+          "label": "Quality Guarantee"
+        },
+        {
+          "number": "24/7",
+          "label": "Support"
+        }
+      ]
+    },
+    "contact": {
+      "whatsapp": "201550005302",
+      "email": "contact@tranex.com",
+      "location": "Tanta, Egypt"
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=61579985293010",
+      "instagram": "https://www.instagram.com/tranex29",
+      "youtube": "https://www.youtube.com/@Tranex5",
+      "twitter": "#"
+    }
+  },
+  "products": [
+    {
+      "id": "tranex-line",
+      "name": "Tranex Line",
+      "description": "Professional flywheel training device designed specifically for major gyms. Provides variable resistance with advanced technology for strength and speed training.",
+      "price": 13000,
+      "currency": "EGP",
+      "badge": {
+        "text": "New",
+        "type": "new"
+      },
+      "features": [
+        "Smart Variable Resistance",
+        "Durable & Strong Design",
+        "Suitable for All Levels"
+      ],
+      "models": [
+        "Standard Model",
+        "Smart Model"
+      ],
+      "modelPrices": [
+        {
+          "name": "Standard Model",
+          "price": 13000
+        },
+        {
+          "name": "Smart Model",
+          "price": 20000
+        }
+      ],
+      "images": [
+        "assets/images/products/pro-x1-1.jpg",
+        "assets/images/products/pro-x1-2.jpg"
+      ],
+      "icon": "💪"
+    },
+    {
+      "id": "tranex-box",
+      "name": "Tranex Box",
+      "description": "Complete flywheel system for functional training and sports rehabilitation. Perfect for physical therapy centers and professional clubs.",
+      "price": 30000,
+      "currency": "EGP",
+      "badge": {
+        "text": "Best Seller",
+        "type": "best-seller"
+      },
+      "features": [
+        "Advanced Rehabilitation System",
+        "Precise Performance Measurements",
+        "Easy to Use"
+      ],
+      "models": [
+        "Standard Model",
+        "Smart Model"
+      ],
+      "modelPrices": [
+        {
+          "name": "Standard Model",
+          "price": 30000
+        },
+        {
+          "name": "Smart Model",
+          "price": 37000
+        }
+      ],
+      "images": [
+        "assets/images/products/elite-y2-1.jpg",
+        "assets/images/products/elite-y2-2.jpg"
+      ],
+      "icon": "🏋️"
+    },
+    {
+      "id": "tranex-cono",
+      "name": "Tranex Cono",
+      "description": "Our most powerful device. Designed for professional athletes with high resistance capabilities and exceptional performance for explosive power development.",
+      "price": 33000,
+      "currency": "EGP",
+      "badge": {
+        "text": "Premium",
+        "type": "premium"
+      },
+      "features": [
+        "Maximum Resistance Power",
+        "For Professional Athletes",
+        "Advanced Technology"
+      ],
+      "models": [
+        "Standard Model",
+        "Smart Model"
+      ],
+      "modelPrices": [
+        {
+          "name": "Standard Model",
+          "price": 33000
+        },
+        {
+          "name": "Smart Model",
+          "price": 40000
+        }
+      ],
+      "images": [
+        "assets/images/products/power-z3-1.jpg",
+        "assets/images/products/power-z3-2.jpg"
+      ],
+      "icon": "⚡"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "resistance-squat",
+      "title": "Resistance Squat",
+      "description": "Essential exercise for developing leg muscles and explosive power using advanced Flywheel technology.",
+      "videoUrl": "https://www.youtube.com/embed/fQRc7LVQL0k",
+      "tags": ["Legs", "Power", "Intermediate"],
+      "thumbnail": "assets/images/exercises/squat-thumb.jpg"
+    },
+    {
+      "id": "horizontal-press",
+      "title": "Horizontal Press",
+      "description": "Develop chest and arm muscles with complete control over resistance and speed.",
+      "videoUrl": "https://www.youtube.com/embed/fQRc7LVQL0k",
+      "tags": ["Chest", "Arms", "Advanced"],
+      "thumbnail": "assets/images/exercises/press-thumb.jpg"
+    },
+    {
+      "id": "rear-pull",
+      "title": "Rear Pull",
+      "description": "Strengthen back and rear shoulder muscles with variable resistance for maximum benefit.",
+      "videoUrl": "https://www.youtube.com/embed/fQRc7LVQL0k",
+      "tags": ["Back", "Shoulders", "Intermediate"],
+      "thumbnail": "assets/images/exercises/pull-thumb.jpg"
+    },
+    {
+      "id": "lateral-lunges",
+      "title": "Lateral Lunges",
+      "description": "Improve balance and functional strength with advanced resistance technology.",
+      "videoUrl": "https://www.youtube.com/embed/fQRc7LVQL0k",
+      "tags": ["Legs", "Balance", "Beginner"],
+      "thumbnail": "assets/images/exercises/lunges-thumb.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gallery-1",
+      "title": "Equipment Image 1",
+      "image": "assets/images/gallery/image-1.jpg",
+      "icon": "🏋️‍♂️"
+    },
+    {
+      "id": "gallery-2",
+      "title": "Equipment Image 2",
+      "image": "assets/images/gallery/image-2.jpg",
+      "icon": "💪"
+    },
+    {
+      "id": "gallery-3",
+      "title": "Equipment Image 3",
+      "image": "assets/images/gallery/image-3.jpg",
+      "icon": "⚡"
+    },
+    {
+      "id": "gallery-4",
+      "title": "Equipment Image 4",
+      "image": "assets/images/gallery/image-4.jpg",
+      "icon": "🎯"
+    },
+    {
+      "id": "gallery-5",
+      "title": "Equipment Image 5",
+      "image": "assets/images/gallery/image-5.jpg",
+      "icon": "🏆"
+    },
+    {
+      "id": "gallery-6",
+      "title": "Equipment Image 6",
+      "image": "assets/images/gallery/image-6.jpg",
+      "icon": "🔥"
+    }
+  ]
+}
